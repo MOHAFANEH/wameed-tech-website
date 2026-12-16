@@ -19,6 +19,9 @@ const nextConfig = {
       beforeFiles: [
         { source: '/bluecloud', destination: 'https://bluecloud-preview.vercel.app/bluecloud' },
         { source: '/bluecloud/:path*', destination: 'https://bluecloud-preview.vercel.app/bluecloud/:path*' },
+        // Fictional demo clinic site shown to doctors (basePath /doctorswebsite).
+        { source: '/doctorswebsite', destination: 'https://wameed-doctorswebsite-demo.vercel.app/doctorswebsite' },
+        { source: '/doctorswebsite/:path*', destination: 'https://wameed-doctorswebsite-demo.vercel.app/doctorswebsite/:path*' },
       ],
     }
   },
