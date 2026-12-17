@@ -25,9 +25,12 @@ export default async function middleware(request: NextRequest) {
     return NextResponse.next()
   }
 
-  // Client test site proxied by a rewrite in next.config.js; next-intl must
+  // Client test / demo sites proxied by a rewrite in next.config.js; next-intl must
   // not prefix it with /en or /ar.
-  if (pathname === '/bluecloud' || pathname.startsWith('/bluecloud/')) {
+  if (
+    pathname === '/bluecloud' || pathname.startsWith('/bluecloud/') ||
+    pathname === '/doctorswebsite' || pathname.startsWith('/doctorswebsite/')
+  ) {
     return NextResponse.next()
   }
 
